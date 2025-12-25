@@ -1,0 +1,174 @@
+/* 전체 레이아웃 */
+#container {
+  display: flex;
+  min-height: 100vh;
+}
+
+/* 사이드바 */
+#sidebar {
+  width: 220px;
+  padding: 15px;
+  border-right: 2px solid #ccc;
+  background-color: #f9f9f9;
+}
+
+#sidebar h2 {
+  margin-top: 0;
+}
+
+/* 메인 영역 */
+#main {
+  flex: 1;
+  text-align: center;
+  padding: 20px;
+}
+
+/* 게임 제목 */
+.game-title {
+  font-size: 28px;
+  font-weight: bold;
+  margin-bottom: 10px;
+  text-align: center;
+}
+
+/* 게임 룰 */
+.game-rules {
+  text-align: center;
+  margin-bottom: 20px;
+  font-size: 14px;
+}
+
+.game-rules ol {
+  display: inline-block;
+  text-align: left;
+  margin: 0 auto;
+  padding-left: 20px;
+}
+
+/* 보드 행 */
+.board-row {
+  margin: 20px 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.board-label {
+  margin-right: 10px;
+  font-weight: bold;
+}
+
+/* 카드 기본 스타일 */
+.card {
+  display: inline-block;
+  width: 60px;
+  height: 90px;
+  margin: 5px;
+  text-align: center;
+  line-height: 90px;
+  font-weight: bold;
+  border: 2px solid #333;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+/* 색상 카드 */
+.card.white {
+  background-color: #f9f9f9;
+  color: black;
+}
+.card.black {
+  background-color: #222;
+  color: white;
+}
+
+/* 선택된 딜러 카드 (클릭 시 초록색 테두리) */
+.card.selected {
+  border: 3px solid green;
+  box-shadow: 0 0 5px green;
+}
+
+/* 사용자가 추측 실패로 오픈한 패 (파란색) */
+.card.user-reveal {
+  border: 3px solid blue;
+  box-shadow: 0 0 5px blue;
+}
+
+/* 딜러가 맞춘 패 (빨간색) */
+.card.dealer-hit {
+  border: 3px solid red;
+  box-shadow: 0 0 5px red;
+}
+
+/* 입력 영역 */
+#input-area {
+  margin-top: 20px;
+}
+
+.answer-row {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  margin-bottom: 10px;
+}
+
+#input-area button {
+  padding: 8px 16px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+/* 버튼 줄 (숫자 버튼 두 줄) */
+.button-row {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 8px;
+  gap: 5px;
+}
+
+/* 버튼 선택 강조 */
+#number-buttons button.selected,
+#color-buttons button.selected {
+  background-color: #007bff;
+  color: white;
+}
+
+/* 바닥패 줄 (2줄로 표시) */
+.floor-row {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 10px;
+}
+
+/* 메시지 영역 */
+#message {
+  margin-top: 15px;
+  font-size: 16px;
+  font-weight: bold;
+}
+
+/* 점수 표시 */
+#score {
+  margin-top: 10px;
+  font-size: 14px;
+}
+
+/* 타임라인 */
+#timeline {
+  margin-top: 20px;
+  max-height: 200px;
+  overflow-y: auto;
+  text-align: left;
+  font-size: 13px;
+}
+
+#difficulty-area {
+  text-align: center;
+  margin: 15px 0;
+  font-size: 14px;
+}
+
+#difficulty {
+  padding: 5px 10px;
+  font-size: 14px;
+}

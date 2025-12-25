@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <title>다빈치코드 게임</title>
+  <link rel="stylesheet" href="style_1.css">
+</head>
+<body>
+  <div id="container">
+    <!-- 사이드바 -->
+    <div id="sidebar">
+      <h2>게임 정보</h2>
+      <div id="score">시도 횟수: 0</div>
+      <div id="message"></div>
+      <div id="timeline"></div>
+    </div>
+
+    <!-- 메인 -->
+    <div id="main">
+      <!-- 게임 이름 -->
+      <h1 class="game-title">다빈치코드</h1>
+
+      <!-- 게임 룰 -->
+      <div class="game-rules">
+        <p><strong>게임 룰</strong></p>
+        <ol>
+          <li>매턴 시작 시 바닥패를 하나 가져온다.</li>
+          <li>딜러의 패를 맞추지 못하면 나의 패를 자동으로 오픈하고 딜러 턴으로 넘어간다.</li>
+          <li>딜러의 패를 맞추면 계속해서 맞출 수 있다.</li>
+          <li>딜러의 패 선택은 클릭으로 한다.</li>
+          <li>사용자가 추측 실패로 오픈한 패 : <span style="color:blue;">파란색</span>, 딜러가 맞춘 패 : <span style="color:red;">빨간색</span></li>
+        </ol>
+      </div>
+
+      <!-- 난이도 선택 -->
+<div id="difficulty-area">
+  <label for="difficulty">난이도 선택: </label>
+  <select id="difficulty" onchange="setDifficulty()">
+    <option value="easy">쉬움</option>
+    <option value="normal" selected>보통</option>
+    <option value="hard">어려움</option>
+  </select>
+</div>
+
+      <!-- 딜러 패 -->
+      <div class="board-row">
+        <div class="board-label">딜러 패</div>
+        <div id="dealer-board"></div>
+      </div>
+
+      <!-- 바닥 패 -->
+      <div class="board-row">
+        <div class="board-label">바닥 패</div>
+        <div id="floor-board"></div>
+      </div>
+
+      <!-- 사용자 패 -->
+      <div class="board-row">
+        <div class="board-label">내 패</div>
+        <div id="user-board"></div>
+      </div>
+
+      <!-- 입력 영역 -->
+      <div id="input-area">
+        <div id="number-buttons"></div>
+        <div id="color-buttons"></div>
+        <button onclick="makeGuess()">추측하기</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script_1.js"></script>
+</body>
+</html>
